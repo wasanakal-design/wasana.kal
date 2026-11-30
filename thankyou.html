@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ขอบคุณสำหรับคำสั่งซื้อ | BODY SCENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #f9f7f2;
+      color: #2c2a29;
+      font-family: 'Prompt', sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 48px;
+      border-bottom: 1px solid #e6e1d6;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.25em;
+      text-decoration: none;
+      color: #2c2a29;
+      font-weight: 500;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #5c5852;
+      margin-left: 28px;
+      font-size: 0.95rem;
+    }
+    .thankyou-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .thankyou-card {
+      max-width: 500px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #e6e1d6;
+      padding: 56px 40px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(44, 42, 41, 0.03);
+    }
+    .check-circle {
+      width: 56px;
+      height: 56px;
+      border: 1px solid #2c2a29;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 1.4rem;
+      color: #2c2a29;
+    }
+    .thankyou-subtitle {
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      color: #8c857b;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .thankyou-title {
+      font-size: 2rem;
+      font-weight: 400;
+      margin: 0 0 14px;
+    }
+    .thankyou-desc {
+      color: #6b665f;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin: 0 0 32px;
+      font-weight: 300;
+    }
+    .home-btn {
+      display: inline-block;
+      padding: 13px 36px;
+      background-color: #2c2a29;
+      color: #f9f7f2;
+      text-decoration: none;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      transition: background-color 0.25s;
+    }
+    .home-btn:hover {
+      background-color: #454240;
+    }
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 18px 20px;
+      }
+      .thankyou-card {
+        padding: 40px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">BODY SCENT</a>
+    <nav class="nav-links">
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">สินค้า</a>
+    </nav>
+  </header>
+
+  <main class="thankyou-wrapper">
+    <div class="thankyou-card">
+      <div class="check-circle">&#10003;</div>
+      <div class="thankyou-subtitle">THANK YOU</div>
+      <h1 class="thankyou-title">ขอบคุณสำหรับคำสั่งซื้อ</h1>
+      <p class="thankyou-desc">
+        เราได้รับข้อมูลการสั่งซื้อของคุณเรียบร้อยแล้ว<br>
+        ทีมงานจะรีบตรวจสอบและติดต่อกลับโดยเร็วที่สุด
+      </p>
+      <a href="index.html" class="home-btn">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

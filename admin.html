@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>จัดการคำสั่งซื้อ | BODY SCENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #f9f7f2;
+      color: #2c2a29;
+      font-family: 'Prompt', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 48px;
+      border-bottom: 1px solid #e6e1d6;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.25em;
+      text-decoration: none;
+      color: #2c2a29;
+      font-weight: 500;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #5c5852;
+      margin-left: 28px;
+      font-size: 0.95rem;
+    }
+    .admin-section {
+      max-width: 1140px;
+      margin: 50px auto 80px;
+      padding: 0 24px;
+    }
+    .page-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .page-subtitle {
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      color: #8c857b;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .page-title {
+      font-size: 2.2rem;
+      font-weight: 400;
+      margin: 0;
+    }
+    .divider {
+      width: 40px;
+      height: 1px;
+      background-color: #c5bdb0;
+      margin: 18px auto 0;
+    }
+    .table-container {
+      background: #ffffff;
+      border: 1px solid #e6e1d6;
+      overflow-x: auto;
+      box-shadow: 0 10px 30px rgba(44, 42, 41, 0.03);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+    }
+    thead {
+      background-color: #f2eee6;
+      border-bottom: 1px solid #dfd8ca;
+    }
+    th {
+      padding: 16px 18px;
+      text-align: left;
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: #3d3a36;
+      white-space: nowrap;
+    }
+    td {
+      padding: 15px 18px;
+      border-bottom: 1px solid #f0ece3;
+      font-size: 0.9rem;
+      color: #4a4641;
+      vertical-align: top;
+    }
+    tbody tr:hover {
+      background-color: #fcfbf8;
+    }
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 18px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">BODY SCENT</a>
+    <nav class="nav-links">
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">สินค้า</a>
+    </nav>
+  </header>
+
+  <main class="admin-section">
+    <div class="page-header">
+      <div class="page-subtitle">ADMIN DASHBOARD</div>
+      <h1 class="page-title">รายการคำสั่งซื้อทั้งหมด</h1>
+      <div class="divider"></div>
+    </div>
+
+    <div class="table-container">
+      <table id="ordersTable">
+        <thead>
+          <tr>
+            <th>วันเวลา</th>
+            <th>ชื่อลูกค้า</th>
+            <th>เบอร์โทร/Line</th>
+            <th>รายการสินค้า</th>
+            <th>จำนวนเงินรวม</th>
+            <th>หมายเหตุ</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
